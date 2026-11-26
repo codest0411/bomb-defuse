@@ -6,10 +6,10 @@
 
 A tense, level-based bomb disposal game that runs entirely in your terminal.
 
-!\[Python](https://img.shields.io/badge/python-3.8%2B-blue?logo=python\&logoColor=white)
-!\[Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
-!\[Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-!\[License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/python-3.8%2B-blue?logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 <br>
 
