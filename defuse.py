@@ -23,7 +23,7 @@ WIRE_COLORS = {"RED": 3, "BLUE": 5, "YELLOW": 2, "GREEN": 1, "WHITE": 6}
 BOMB_WORDS = ["fuse", "timer", "wire", "defuse", "circuit", "trigger", "payload",
               "battery", "capacitor", "detonator", "sensor", "relay", "switch"]
 
-# name, flavour, modules, seconds, kinds, rearm_events
+# name, flavour, modules, seconds, kinds, rearm_events, Yup!
 ALL = ["wires", "math", "sequence", "binary", "memory", "scramble"]
 LEVELS = [
     ("TRAINING BOMB", "Relax. This one is basically a toy.",      2, 60, ["wires", "math"], False),
